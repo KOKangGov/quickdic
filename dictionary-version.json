@@ -1,10 +1,10 @@
 {
-  "version": "2026.11.15",
+  "version": "2026.11.22",
   "schema": 2,
-  "built_at": "2026-11-15T22:56:17+00:00",
+  "built_at": "2026-11-22T23:45:23+00:00",
   "file": "quickdic.db.gz",
   "gz_size": 222922939,
-  "gz_sha256": "538238acdf68d986a449b20c16e7c3ccb7c9e8cc2914ad726fee1ac298a69eff",
+  "gz_sha256": "17a36e5d569cd2f49d85d2084aaf293e312525b246b1e10fa018d64d9a915639",
   "db_size": 329695232,
   "en_source": "Fri, 30 Oct 2026 20:48:24 GMT",
   "ko_source": "Fri, 30 Oct 2026 20:51:01 GMT",
